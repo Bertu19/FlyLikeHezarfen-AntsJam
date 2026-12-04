@@ -1,0 +1,94 @@
+[gd_scene format=3 uid="uid://bvx0fclvsv71n"]
+
+[ext_resource type="Script" uid="uid://b3hyplm4tli20" path="res://scripts/MainMenu.gd" id="1_0ykhv"]
+[ext_resource type="Texture2D" uid="uid://h6yfqfqcdm8a" path="res://assets/sprites/designer_bg_1.jpg" id="2_8a8k8"]
+[ext_resource type="Texture2D" uid="uid://csbglj6r1dfr1" path="res://assets/sprites/background_2.jpg" id="2_l72w3"]
+[ext_resource type="Texture2D" uid="uid://cnapwnlmhddhd" path="res://assets/sprites/designer_bg_2.jpg" id="3_7la6k"]
+[ext_resource type="Texture2D" uid="uid://b55ci60dav8n4" path="res://assets/sprites/background_3.jpg" id="3_826wr"]
+[ext_resource type="Texture2D" uid="uid://uvfrulgkpge0" path="res://assets/sprites/designer_bg_3.jpg" id="4_2nypq"]
+[ext_resource type="Texture2D" uid="uid://853ktpa3njvv" path="res://assets/sprites/background_4.jpg" id="4_ucygd"]
+[ext_resource type="Texture2D" uid="uid://dgknnuh3j6pcs" path="res://assets/sprites/designer_bg_4.jpg" id="5_bky6r"]
+[ext_resource type="Texture2D" uid="uid://d0ei1384ef73a" path="res://assets/sprites/bg1.jpg" id="9_2nypq"]
+[ext_resource type="Texture2D" uid="uid://cayr5tl36usad" path="res://assets/sprites/bg3.jpg" id="10_bky6r"]
+[ext_resource type="Texture2D" uid="uid://dyh48jm10hc2b" path="res://assets/sprites/bg2.jpg" id="11_l4mxc"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_yr8pr"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_8a8k8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_7la6k")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_2nypq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_bky6r")
+}],
+"loop": 1,
+"name": &"designer_bg",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_l72w3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_826wr")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_ucygd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_2nypq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_bky6r")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_l4mxc")
+}],
+"loop": 1,
+"name": &"mainmenu_bg",
+"speed": 6.0
+}]
+
+[sub_resource type="SystemFont" id="SystemFont_2nypq"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_osl7t"]
+font = SubResource("SystemFont_2nypq")
+
+[node name="MainMenu" type="Control" unique_id=1364919679]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_right = -480.0
+offset_bottom = -270.0
+script = ExtResource("1_0ykhv")
+
+[node name="Background" type="AnimatedSprite2D" parent="." unique_id=516039618]
+scale = Vector2(0.17441861, 0.17578125)
+sprite_frames = SubResource("SpriteFrames_yr8pr")
+animation = &"mainmenu_bg"
+autoplay = "mainmenu_bg"
+frame_progress = 0.37400088
+centered = false
+
+[node name="StartLabel" type="Label" parent="." unique_id=1575676977]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 3.8250003
+anchor_top = 5.4750004
+anchor_right = 8.025001
+anchor_bottom = 6.05
+offset_left = 164.47499
+offset_top = 213.525
+offset_right = 332.47498
+offset_bottom = 236.525
+text = "PRESS SPACE TO PLAY"
+label_settings = SubResource("LabelSettings_osl7t")
+horizontal_alignment = 1
+vertical_alignment = 1

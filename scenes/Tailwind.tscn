@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://r3jl2fsc66qw"]
+
+[ext_resource type="Script" uid="uid://bpldsn4b0vnax" path="res://scripts/Tailwind.gd" id="1_ouisv"]
+[ext_resource type="Texture2D" uid="uid://dcbnpwhfx1x1s" path="res://assets/sprites/tailwind.png" id="2_q58d8"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_y8wd8"]
+size = Vector2(14, 36)
+
+[node name="Tailwind" type="Area2D" unique_id=489871436]
+script = ExtResource("1_ouisv")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1762773098]
+shape = SubResource("RectangleShape2D_y8wd8")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1080057006]
+position = Vector2(0.49999958, -2.9802322e-07)
+scale = Vector2(0.8749999, 0.7916667)
+texture = ExtResource("2_q58d8")

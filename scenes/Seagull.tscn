@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://cv1iqi6vf5w7"]
+
+[ext_resource type="Script" uid="uid://dl2641lq7hf65" path="res://scripts/Seagull.gd" id="1_x58es"]
+[ext_resource type="Texture2D" uid="uid://ergtlf0nuavq" path="res://assets/sprites/marti1.png" id="2_3u264"]
+[ext_resource type="Texture2D" uid="uid://dw1qftcj7tukd" path="res://assets/sprites/marti2.png" id="3_3u264"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_y8wd8"]
+radius = 12.0
+
+[node name="Seagull" type="Area2D" unique_id=637966676]
+script = ExtResource("1_x58es")
+seagull_textures = Array[Texture2D]([ExtResource("2_3u264"), ExtResource("3_3u264")])
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=563030111]
+scale = Vector2(0.7, 0.7)
+texture = ExtResource("2_3u264")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=50753679]
+position = Vector2(-1, -5)
+shape = SubResource("CircleShape2D_y8wd8")

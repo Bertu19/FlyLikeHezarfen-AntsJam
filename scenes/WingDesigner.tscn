@@ -1,0 +1,159 @@
+[gd_scene format=3 uid="uid://b7ltod2ysus5t"]
+
+[ext_resource type="Texture2D" uid="uid://dgknnuh3j6pcs" path="res://assets/sprites/designer_bg_4.jpg" id="1_jj47y"]
+[ext_resource type="Script" uid="uid://cps0myuq6b4yh" path="res://scripts/WingDesigner.gd" id="1_ww0sd"]
+[ext_resource type="Texture2D" uid="uid://h6yfqfqcdm8a" path="res://assets/sprites/designer_bg_1.jpg" id="2_ww0sd"]
+[ext_resource type="Texture2D" uid="uid://cnapwnlmhddhd" path="res://assets/sprites/designer_bg_2.jpg" id="3_iv3j0"]
+[ext_resource type="Texture2D" uid="uid://uvfrulgkpge0" path="res://assets/sprites/designer_bg_3.jpg" id="4_8ec25"]
+[ext_resource type="Texture2D" uid="uid://bj4by3rbyw82" path="res://assets/sprites/wing_classic.png" id="6_cbgdm"]
+[ext_resource type="Texture2D" uid="uid://carcpwjrysx6h" path="res://assets/sprites/wing_motor.png" id="7_mho2a"]
+[ext_resource type="Texture2D" uid="uid://01ysj1jjq2t4" path="res://assets/sprites/wing_phoenix.png" id="8_o4tcr"]
+[ext_resource type="Texture2D" uid="uid://bqkag4d2x5fkb" path="res://assets/sprites/icon_part_wind.png" id="9_l83cf"]
+[ext_resource type="Texture2D" uid="uid://jhwr2nrb7gf6" path="res://assets/sprites/icon_part_sparks.png" id="10_l8k3x"]
+[ext_resource type="Texture2D" uid="uid://c57piega7ffhr" path="res://assets/sprites/icon_part_gold.png" id="11_bbnsj"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_y8wd8"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_jj47y")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_ww0sd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_iv3j0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_8ec25")
+}],
+"loop": 1,
+"name": &"wingdesigner_bg",
+"speed": 5.0
+}]
+
+[node name="WingDesigner" type="Control" unique_id=1338125184]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_ww0sd")
+
+[node name="Background" type="AnimatedSprite2D" parent="." unique_id=1844620806]
+position = Vector2(-1.1920929e-07, 1.1920929e-07)
+scale = Vector2(0.17441858, 0.17578126)
+sprite_frames = SubResource("SpriteFrames_y8wd8")
+animation = &"wingdesigner_bg"
+autoplay = "wingdesigner_bg"
+centered = false
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=1214614447]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.483
+anchor_top = 0.16700001
+anchor_right = 0.93100005
+anchor_bottom = 0.77400005
+offset_left = -42.84001
+offset_top = -0.09000397
+offset_right = 15.119965
+offset_bottom = 16.019989
+
+[node name="GoldLabel" type="Label" parent="VBoxContainer" unique_id=695252367]
+layout_mode = 2
+
+[node name="ShopContainer" type="VBoxContainer" parent="VBoxContainer" unique_id=1058658187]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="WingsRow" type="HBoxContainer" parent="VBoxContainer/ShopContainer" unique_id=1729549332]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="WingCard1" type="VBoxContainer" parent="VBoxContainer/ShopContainer/WingsRow" unique_id=21353337]
+layout_mode = 2
+
+[node name="Icon" type="TextureRect" parent="VBoxContainer/ShopContainer/WingsRow/WingCard1" unique_id=2050394526]
+custom_minimum_size = Vector2(80, 56)
+layout_mode = 2
+texture = ExtResource("6_cbgdm")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="ActionBtn" type="Button" parent="VBoxContainer/ShopContainer/WingsRow/WingCard1" unique_id=762828514]
+layout_mode = 2
+
+[node name="WingCard2" type="VBoxContainer" parent="VBoxContainer/ShopContainer/WingsRow" unique_id=1468478792]
+layout_mode = 2
+
+[node name="Icon" type="TextureRect" parent="VBoxContainer/ShopContainer/WingsRow/WingCard2" unique_id=504403390]
+custom_minimum_size = Vector2(80, 56)
+layout_mode = 2
+texture = ExtResource("7_mho2a")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="ActionBtn" type="Button" parent="VBoxContainer/ShopContainer/WingsRow/WingCard2" unique_id=1724490034]
+layout_mode = 2
+
+[node name="WingCard3" type="VBoxContainer" parent="VBoxContainer/ShopContainer/WingsRow" unique_id=1290614623]
+layout_mode = 2
+
+[node name="Icon" type="TextureRect" parent="VBoxContainer/ShopContainer/WingsRow/WingCard3" unique_id=262795803]
+custom_minimum_size = Vector2(80, 56)
+layout_mode = 2
+texture = ExtResource("8_o4tcr")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="ActionBtn" type="Button" parent="VBoxContainer/ShopContainer/WingsRow/WingCard3" unique_id=998707026]
+layout_mode = 2
+
+[node name="ParticlesRow" type="HBoxContainer" parent="VBoxContainer/ShopContainer" unique_id=1386259298]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="PartCard1" type="VBoxContainer" parent="VBoxContainer/ShopContainer/ParticlesRow" unique_id=1831873099]
+layout_mode = 2
+
+[node name="Icon" type="TextureRect" parent="VBoxContainer/ShopContainer/ParticlesRow/PartCard1" unique_id=646669798]
+custom_minimum_size = Vector2(80, 28)
+layout_mode = 2
+texture = ExtResource("9_l83cf")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="ActionBtn" type="Button" parent="VBoxContainer/ShopContainer/ParticlesRow/PartCard1" unique_id=931954325]
+layout_mode = 2
+
+[node name="PartCard2" type="VBoxContainer" parent="VBoxContainer/ShopContainer/ParticlesRow" unique_id=1788789306]
+layout_mode = 2
+
+[node name="Icon" type="TextureRect" parent="VBoxContainer/ShopContainer/ParticlesRow/PartCard2" unique_id=814531939]
+custom_minimum_size = Vector2(80, 28)
+layout_mode = 2
+texture = ExtResource("10_l8k3x")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="ActionBtn" type="Button" parent="VBoxContainer/ShopContainer/ParticlesRow/PartCard2" unique_id=883410857]
+layout_mode = 2
+
+[node name="PartCard3" type="VBoxContainer" parent="VBoxContainer/ShopContainer/ParticlesRow" unique_id=1036640959]
+layout_mode = 2
+
+[node name="Icon" type="TextureRect" parent="VBoxContainer/ShopContainer/ParticlesRow/PartCard3" unique_id=297385895]
+custom_minimum_size = Vector2(80, 28)
+layout_mode = 2
+texture = ExtResource("11_bbnsj")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="ActionBtn" type="Button" parent="VBoxContainer/ShopContainer/ParticlesRow/PartCard3" unique_id=1866439379]
+layout_mode = 2
+
+[node name="FlyAgainButton" type="Button" parent="VBoxContainer" unique_id=485944486]
+layout_mode = 2
+text = "FLY AGAIN"

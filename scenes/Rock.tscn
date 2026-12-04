@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://b31vao8hn0qs2"]
+
+[ext_resource type="Script" uid="uid://jtwb87727xiy" path="res://scripts/Rock.gd" id="1_wmx41"]
+[ext_resource type="Texture2D" uid="uid://c6cajglnfyk60" path="res://assets/sprites/tas.png" id="2_8hfn2"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_y8wd8"]
+
+[node name="Rock" type="Area2D" unique_id=1212810258]
+script = ExtResource("1_wmx41")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1935434891]
+scale = Vector2(0.6, 0.6)
+texture = ExtResource("2_8hfn2")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=878855481]
+position = Vector2(-2, -3)
+shape = SubResource("CircleShape2D_y8wd8")
